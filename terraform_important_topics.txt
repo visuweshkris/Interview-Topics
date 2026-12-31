@@ -1,0 +1,264 @@
+TERRAFORM IMPORTANT TOPICS TO COVER
+======================================
+
+1. TERRAFORM BASICS
+-------------------
+- What is Terraform / Infrastructure as Code (IaC)
+- Terraform workflow
+- terraform init
+- terraform plan
+- terraform apply
+- terraform destroy
+- Providers
+- Resources
+- Terraform Registry
+- .tf file structure
+
+2. TERRAFORM CONFIGURATION LANGUAGE (HCL)
+----------------------------------------
+- Variables
+- Outputs
+- Locals
+- Data sources
+- Resource arguments
+- Expressions and functions
+- Conditional expressions
+- for expressions
+- count
+- for_each
+- Dynamic blocks
+
+3. STATE MANAGEMENT
+-------------------
+- terraform.tfstate
+- Local vs remote state
+- Azure Storage backend
+- State locking
+- terraform state list
+- terraform state show
+- terraform state mv
+- terraform state rm
+- State security
+- State drift
+- State migration
+
+4. TERRAFORM MODULES
+--------------------
+- Why modules?
+- Root vs child modules
+- Input variables
+- Outputs
+- Module versioning
+- Reusable Azure modules
+- Module composition
+- Module best practices
+
+5. TERRAFORM LIFECYCLE
+----------------------
+- create_before_destroy
+- prevent_destroy
+- ignore_changes
+- replace_triggered_by
+- Resource dependencies
+- depends_on
+
+6. META-ARGUMENTS
+-----------------
+- count
+- for_each
+- depends_on
+- provider
+- lifecycle
+
+7. DATA SOURCES
+---------------
+- Reading existing Azure resources
+- Difference between resource and data
+- Existing Resource Group
+- Existing VNet
+- Existing Key Vault
+- Existing subscription
+
+8. PROVIDERS
+------------
+- Provider configuration
+- Provider versions
+- Provider aliases
+- Multiple Azure subscriptions
+- Provider authentication
+- Version constraints
+
+9. IMPORT AND EXISTING INFRASTRUCTURE
+-------------------------------------
+- terraform import
+- Import blocks
+- Importing existing Azure resources
+- Importing resources into modules
+- Configuration vs state
+- moved blocks
+- removed blocks
+
+10. TERRAFORM ENVIRONMENTS
+--------------------------
+- Dev / QA / UAT / Prod
+- .tfvars
+- Variable files
+- Workspaces
+- Separate state per environment
+- Workspaces vs separate configurations
+
+11. AZURE + TERRAFORM
+---------------------
+Important Azure resources to practice creating with Terraform:
+
+- Resource Groups
+- VNets
+- Subnets
+- NSGs
+- Azure Storage
+- Key Vault
+- Managed Identity
+- Azure RBAC
+- Private Endpoints
+- Private DNS
+- App Service
+- Azure Functions
+- AKS
+- Azure SQL
+- Load Balancer
+- Application Gateway
+- Azure Monitor
+- Log Analytics
+- Diagnostic Settings
+
+12. ADVANCED TERRAFORM
+----------------------
+- terraform refresh / refresh behavior
+- Drift detection
+- Dependency graph
+- terraform graph
+- terraform console
+- terraform test
+- terraform validate
+- terraform fmt
+- terraform providers
+- Provider aliases
+- Module composition
+- Resource replacement
+- Zero-downtime deployments
+- State migration
+- moved blocks
+- removed blocks
+
+13. TERRAFORM SECURITY
+----------------------
+- Secrets in Terraform
+- Sensitive variables
+- State-file security
+- Azure Storage backend security
+- Managed Identity
+- Service Principals
+- OIDC / Workload Identity Federation
+- Least-privilege RBAC
+- Key Vault integration
+- Private Endpoints
+- Azure Policy
+- Security scanning
+
+14. TERRAFORM + CI/CD
+---------------------
+Understand this workflow:
+
+Git
+  |
+Pull Request
+  |
+Terraform fmt
+  |
+Terraform validate
+  |
+Security scan
+  |
+Terraform plan
+  |
+Approval
+  |
+Terraform apply
+  |
+Azure
+
+Important CI/CD topics:
+- Azure DevOps
+- GitHub Actions
+- Remote state
+- Service connections
+- OIDC authentication
+- Plan artifacts
+- Manual approvals
+- Environment protection
+
+15. IMPORTANT INTERVIEW SCENARIOS
+---------------------------------
+Q1. Someone manually deletes an Azure resource.
+    What happens during the next terraform plan?
+
+Q2. Two engineers run Terraform at the same time.
+    How do you prevent state corruption?
+
+Q3. You have 20 VMs with different configurations.
+    Would you use count or for_each? Why?
+
+Q4. How do you import an existing Azure Key Vault into Terraform?
+
+Q5. Terraform wants to destroy and recreate a production database.
+    How would you investigate?
+
+Q6. How do you store Terraform state securely in Azure?
+
+Q7. How do you deploy the same infrastructure to Dev, QA and Prod?
+
+Q8. How do you authenticate Terraform to Azure without storing a client secret?
+
+Q9. How would you create a reusable Terraform module for Azure Key Vault?
+
+Q10. How do you handle secrets when Terraform itself needs to deploy them?
+
+16. RECOMMENDED LEARNING ORDER
+-----------------------------
+1. Terraform fundamentals
+2. HCL
+3. Variables / Outputs / Locals
+4. Resources / Data Sources
+5. count / for_each
+6. State & Backend
+7. Modules
+8. Lifecycle & Dependencies
+9. Import & Drift
+10. Azure resources
+11. Terraform + CI/CD
+12. Security
+13. Advanced Terraform
+
+17. HIGHEST-PRIORITY TOPICS FOR AZURE TERRAFORM INTERVIEWS
+----------------------------------------------------------
+Focus especially on:
+
+- Terraform State
+- Azure Storage Backend
+- Modules
+- for_each and count
+- Data Sources
+- Terraform Import
+- Lifecycle
+- Dependencies
+- Azure RBAC
+- Managed Identity
+- Private Endpoints
+- Private DNS
+- Key Vault
+- Remote State
+- CI/CD
+- OIDC authentication
+- Secrets management
+- Terraform drift
+- Troubleshooting terraform plan
